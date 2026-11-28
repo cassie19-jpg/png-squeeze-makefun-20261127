@@ -1,5 +1,5 @@
 # PNG squeeze entry
 
-Lossless PNG compressor for make.fun's screenshot squeeze bounty.
+Lossless screenshot PNG compressor for make.fun's png-squeeze bounty.
 
-MIT license. Built with an AI coding agent.
+Uses adaptive PNG screening plus zopfli deflate. MIT (see NOTICE for vendored Apache-2.0 zopfli).
